@@ -1,0 +1,53 @@
+<html>
+<head>
+<title>Smit Baria Resume</title>
+<link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<div class="container">
+<div class="header">
+<img src="download.jpeg" class="profile-img">
+<h1>Smit Baria</h1>
+<p>Gujarat, India</p>
+<p>Email: smit@email.com | Phone: +91 9000000000</p>
+</div>
+<div class="section">
+<h2>Profile</h2>
+<p>
+A passionate computer science student skilled in HTML, CSS, and JavaScript.
+Interested in building modern web applications and continuously learning new technologies.
+ 
+
+</p>
+</div>
+<div class="section">
+<h2>Education</h2>
+<p><b>Bachelor of Computer Engineering</b></p>
+<p>MBIT, Gujarat (2025 – 2029)</p>
+</div>
+<div class="section">
+<h2>Technical Skills</h2>
+<ul>
+<li>HTML, CSS, JavaScript</li>
+<li>C and C++</li>
+<li>Problem Solving</li>
+</ul>
+</div>
+<div class="section">
+<h2>Activities</h2>
+<ul>
+<li>Gyanotsav Participant</li>
+<li>Hackathon Participation</li>
+</ul>
+</div>
+<div class="section">
+<h2>Hobbies</h2>
+<p>Coding, Cricket, Music</p>
+</div>
+<div class="section">
+<h2>Languages</h2>
+<p>English, Hindi, Gujarati</p>
+</div>
+</div
+</body>
+</html>
